@@ -1,0 +1,11 @@
+int main() {
+  float x = 1.5;
+  float y = 2.5;
+  int z = 4;
+  if (x < y) {
+    z = z + 2;
+  } else {
+    z = z - 10;
+  }
+  return z;
+}

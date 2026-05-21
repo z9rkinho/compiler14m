@@ -1,0 +1,3 @@
+/mnt/d/1/compiler/build/CMakeFiles/mini_cc.dir
+/mnt/d/1/compiler/build/CMakeFiles/edit_cache.dir
+/mnt/d/1/compiler/build/CMakeFiles/rebuild_cache.dir

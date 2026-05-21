@@ -1,0 +1,13 @@
+int add1(int x) {
+  return x + 1;
+}
+
+int add2(int x) {
+  int t = add1(x);
+  return t + 1;
+}
+
+int main() {
+  int v = add2(10);
+  return v;
+}

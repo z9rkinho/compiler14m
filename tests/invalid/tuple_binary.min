@@ -1,0 +1,5 @@
+int main() {
+  tuple p = tuple(1, 2);
+  int x = p + 1;
+  return x;
+}
